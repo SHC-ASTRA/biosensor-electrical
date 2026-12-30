@@ -1,4 +1,0 @@
-(fp_lib_table
-	(version 7)
-	(lib (name "Jayse_Footprints")(type "KiCad")(uri "${KIPRJMOD}/Jayse_Footprints.pretty")(options "")(descr ""))
-)
